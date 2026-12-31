@@ -7,5 +7,5 @@
 | convention-*.webp | images/web/convention.webp, already on gospelar.com; cropped to remove the broadcast caption bar | the site owner's existing image | as already used on the site |
 | church-leaders-*.webp | images/web/church-leaders.webp, already on gospelar.com; cropped to remove the broadcast caption bar | the site owner's existing image | as already used on the site |
 
-CC0 covers copyright only. The people in these photos are identifiable;
-the owner should confirm they are comfortable using them in marketing.
+CC0 covers copyright only. The people in these photos are identifiable; the
+owner reviewed all four and approved them for the site on 31 Dec 2026.

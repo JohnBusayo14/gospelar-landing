@@ -189,3 +189,5 @@ owner before launch, or replace with GOFAMINT's own class photos.
   focus to the menu button.
 - 31 Dec 2026 (step 4): the hero photo is preloaded only at desktop widths,
   where it is in the first screen; on phones it sits below the shortcuts.
+- 31 Dec 2026: the owner approved all four photos (two CC0 church photos,
+  the convention and leaders photos) for use on the site; keep them.
