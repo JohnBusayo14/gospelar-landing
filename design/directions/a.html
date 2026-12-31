@@ -1,0 +1,108 @@
+<!doctype html>
+<!-- Direction A: The exercise book. Led by TYPE.
+     Charis SIL for everything: SIL's book face, made for Bible translation in
+     minority languages, so it draws Yorùbá, Igbo and Hausa letters natively.
+     Ground and ink from the student's exercise book: blue-ruled paper, blue
+     ballpoint ink, the red margin line. Harmony: monochromatic blue. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction A: The exercise book</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F5F7FC;        /* exercise-book paper, tinted toward the ruling blue */
+    --rule: #CBD6EE;      /* the printed ruling */
+    --margin: #6F8FD8;    /* the margin line, ruled in the same blue */
+    --text: #15224A;      /* blue-black ballpoint ink */
+    --muted: #4B587D;
+    --accent: #1A56DB;    /* Gospelar blue (app icon) for actions */
+    --font-display: 'Charis SIL', Georgia, serif;
+    --font-text: 'Charis SIL', Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 18px/1.55 var(--font-text); }
+  a { color: inherit; }
+
+  .bar { background: var(--text); color: #E6EBF8; font-size: 15px; padding: 10px 32px; display: flex; gap: 16px; align-items: center; }
+  .bar b { font-weight: 700; color: #fff; }
+  .bar a { margin-left: auto; color: #fff; }
+
+  header { display: flex; align-items: center; gap: 32px; padding: 20px 32px 20px 120px; border-bottom: 1px solid var(--rule); }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 22px; text-decoration: none; }
+  .brand img { width: 30px; height: 30px; }
+  nav { display: flex; gap: 24px; font-size: 16px; }
+  nav a { text-decoration: none; }
+  .head-actions { margin-left: auto; display: flex; gap: 16px; align-items: center; font-size: 16px; }
+  .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 6px; font: 700 17px/1 var(--font-text); text-decoration: none; }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-quiet { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; padding: 0 4px; }
+
+  /* The page is the exercise book: ruled every 36px, red margin at 96px. */
+  .page {
+    position: relative;
+    padding: 56px 32px 72px 120px;
+    background-image: repeating-linear-gradient(to bottom, transparent 0 35px, var(--rule) 35px 36px);
+    background-position: 0 20px;
+  }
+  .page::before { content: ""; position: absolute; top: 0; bottom: 0; left: 96px; width: 2px; background: var(--margin); opacity: .75; }
+
+  .grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: start; max-width: 1240px; }
+  h1 { font: 700 clamp(44px, 6.4vw, 92px)/1.02 var(--font-display); letter-spacing: -0.015em; margin: 0 0 28px; }
+  h1 i { font-weight: 400; }
+  .lead { font-size: 21px; line-height: 36px; max-width: 34em; margin: 0 0 36px; color: var(--muted); }
+  .q { font-style: italic; margin: 0 0 0; font-size: 19px; line-height: 36px; }
+
+  /* The six tasks written as lines in the book. */
+  .tasks { list-style: none; margin: 0 0 36px; padding: 0; columns: 2; column-gap: 40px; }
+  .tasks li { break-inside: avoid; }
+  .tasks a { display: flex; justify-content: space-between; gap: 12px; height: 36px; align-items: end; padding-bottom: 4px; font-size: 19px; text-decoration: none; }
+  .tasks a span:last-child { color: var(--accent); }
+  .actions { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+
+  figure { margin: 8px 0 0; background: #fff; padding: 10px 10px 14px; box-shadow: 0 1px 0 var(--rule), 0 10px 24px -18px rgba(21,34,74,.5); transform: rotate(1.2deg); }
+  figure img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  figcaption { font-size: 14px; font-style: italic; color: var(--muted); padding-top: 8px; }
+
+  @media (max-width: 760px) {
+    header { padding: 16px 20px 16px 52px; } nav, .head-actions .signin { display: none; }
+    .page { padding: 32px 20px 48px 52px; } .page::before { left: 36px; }
+    .grid { grid-template-columns: 1fr; gap: 32px; } .tasks { columns: 1; }
+    .bar { padding: 10px 20px; font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+  <div class="bar"><b>New in the app</b><span>The Holy Bible now reads offline — plus the Church Hymnal and Sunday School videos.</span><a href="/app">Get the app</a></div>
+  <header>
+    <a class="brand" href="/"><img src="../../logo.svg" alt="">Gospelar</a>
+    <nav><a href="#">Product</a><a href="#">How it works</a><a href="#">About</a><a href="#">Contact</a><a href="#">Legal</a></nav>
+    <div class="head-actions"><a class="signin" href="#">Sign in</a><a class="btn btn-primary" href="/app">Get the app</a></div>
+  </header>
+  <main class="page">
+    <div class="grid">
+      <div>
+        <h1>Sunday School, <i>in your pocket.</i></h1>
+        <p class="lead">Weekly lessons, hymns, the Holy Bible and class management for GOFAMINT churches — in English, Yorùbá, Igbo and Hausa. Free for students.</p>
+        <p class="q">What would you like to do with Gospelar?</p>
+        <ul class="tasks">
+          <li><a href="/app"><span>Read this week’s lesson</span><span>›</span></a></li>
+          <li><a href="/app"><span>Sing from the hymn book</span><span>›</span></a></li>
+          <li><a href="/app"><span>Read the Bible offline</span><span>›</span></a></li>
+          <li><a href="#"><span>Mark attendance</span><span>›</span></a></li>
+          <li><a href="#"><span>Lead my church</span><span>›</span></a></li>
+          <li><a href="#"><span>Register for an event</span><span>›</span></a></li>
+        </ul>
+        <div class="actions"><a class="btn btn-primary" href="/app">Download the app</a><a class="btn btn-quiet" href="#">Register for an event</a></div>
+      </div>
+      <figure>
+        <img src="img/class-in-session.jpg" alt="Church members in a class session, taking notes in red banquet chairs" width="1400" height="933">
+        <figcaption>A class in session, Northern Nigeria.</figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>

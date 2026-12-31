@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Direction B: The church hall. Led by IMAGERY.
+     The real class photograph fills the first screen; the words sit on a
+     Gospelar-blue block that rises out of its lower edge. Colours come from
+     the hall itself: the red velvet of the banquet chairs, their gilt frames,
+     whitewashed walls. Andika (SIL's literacy face, drawn for new readers)
+     for all text. Harmony: blue + red split, with warm whites. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction B: The church hall</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FBF8F3;        /* whitewashed hall wall, warm */
+    --text: #1C1A24;
+    --muted: #57525F;
+    --accent: #1A56DB;    /* Gospelar blue */
+    --blue-deep: #1238A6;
+    --chair: #B4162F;     /* banquet-chair velvet */
+    --font-display: 'Andika', 'Segoe UI', sans-serif;
+    --font-text: 'Andika', 'Segoe UI', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 var(--font-text); }
+  a { color: inherit; }
+
+  .bar { background: var(--chair); color: #fff; font-size: 15px; padding: 9px 40px; display: flex; gap: 14px; align-items: center; }
+  .bar b { background: #fff; color: var(--chair); padding: 2px 8px; border-radius: 3px; font-size: 13px; }
+  .bar a { margin-left: auto; font-weight: 700; }
+
+  header { display: flex; align-items: center; gap: 36px; padding: 16px 40px; background: var(--bg); }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 22px; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; }
+  nav { display: flex; gap: 26px; font-size: 16px; }
+  nav a { text-decoration: none; }
+  .head-actions { margin-left: auto; display: flex; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; font: 700 17px/1 var(--font-text); text-decoration: none; }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-line { box-shadow: inset 0 0 0 2px currentColor; }
+  .btn-white { background: #fff; color: var(--blue-deep); }
+
+  .hall { position: relative; }
+  .hall img { display: block; width: 100%; height: min(64vh, 620px); object-fit: cover; object-position: 60% 35%; }
+  .panel {
+    position: relative; margin: -220px 0 0 40px; width: min(760px, calc(100% - 80px));
+    background: var(--accent); color: #fff; padding: 44px 48px 40px;
+    border-top: 6px solid var(--chair);
+  }
+  h1 { font: 700 clamp(40px, 5.2vw, 76px)/1.02 var(--font-display); letter-spacing: -0.02em; margin: 0 0 18px; text-wrap: balance; }
+  .lead { font-size: 19px; max-width: 36em; margin: 0 0 26px; color: #E2EAFD; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  .tasks-wrap { padding: 36px 40px 56px; display: grid; grid-template-columns: 260px 1fr; gap: 32px; align-items: start; }
+  .q { font-weight: 700; font-size: 20px; margin: 6px 0 0; }
+  .tasks { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tasks a { text-decoration: none; padding: 12px 18px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1.5px #E3DCD2; font-size: 16px; }
+  .tasks a:hover { box-shadow: inset 0 0 0 2px var(--accent); }
+
+  @media (max-width: 760px) {
+    header { padding: 14px 20px; } nav, .head-actions .btn-line { display: none; }
+    .bar { padding: 9px 20px; font-size: 14px; }
+    .hall img { height: 300px; }
+    .panel { margin: -48px 12px 0; width: auto; padding: 28px 22px; }
+    .tasks-wrap { grid-template-columns: 1fr; padding: 28px 20px 40px; gap: 14px; }
+  }
+</style>
+</head>
+<body>
+  <div class="bar"><b>New in the app</b><span>The Holy Bible now reads offline — plus the Church Hymnal and Sunday School videos.</span><a href="/app">Get the app</a></div>
+  <header>
+    <a class="brand" href="/"><img src="../../logo.svg" alt="">Gospelar</a>
+    <nav><a href="#">Product</a><a href="#">How it works</a><a href="#">About</a><a href="#">Contact</a><a href="#">Legal</a></nav>
+    <div class="head-actions"><a class="btn btn-line" href="#">Sign in</a><a class="btn btn-primary" href="/app">Get the app</a></div>
+  </header>
+  <main>
+    <div class="hall">
+      <img src="img/class-in-session.jpg" alt="Church members in a class session, taking notes in red banquet chairs" width="1400" height="933">
+    </div>
+    <div class="panel">
+      <h1>Sunday School, in your pocket.</h1>
+      <p class="lead">Weekly lessons, hymns, the Holy Bible and class management for GOFAMINT churches — in English, Yorùbá, Igbo and Hausa. Free for students.</p>
+      <div class="actions"><a class="btn btn-white" href="/app">Download the app</a><a class="btn btn-line" href="#">Register for an event</a></div>
+    </div>
+    <div class="tasks-wrap">
+      <p class="q">What would you like to do with Gospelar?</p>
+      <div class="tasks">
+        <a href="/app">Read this week’s lesson</a><a href="/app">Sing from the hymn book</a><a href="/app">Read the Bible offline</a>
+        <a href="#">Mark attendance</a><a href="#">Lead my church</a><a href="#">Register for an event</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

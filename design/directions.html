@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- human-design:board: several candidates side by side; fingerprint.py and slop_check.py skip it inside a folder. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gospelar.com: three directions</title>
+<style>
+  body { margin: 0; padding: 24px; font: 15px/1.5 system-ui, sans-serif; background: Canvas; color: CanvasText; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  p.note { margin: 0 0 20px; max-width: 70em; }
+  .board { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 28px; }
+  figure { margin: 0; }
+  figcaption { margin-top: 10px; }
+  figcaption b { display: block; font-size: 16px; }
+  .frames { display: flex; gap: 10px; align-items: flex-start; }
+  .wide { flex: 1; aspect-ratio: 1440 / 900; overflow: hidden; border: 1px solid GrayText; }
+  .wide iframe { width: 1440px; height: 900px; border: 0; transform-origin: 0 0; }
+  .phone { width: 120px; height: 260px; overflow: hidden; border: 1px solid GrayText; flex: none; }
+  .phone iframe { width: 390px; height: 845px; border: 0; transform: scale(.3077); transform-origin: 0 0; }
+</style>
+</head>
+<body>
+<h1>gospelar.com: three directions for the first screen</h1>
+<p class="note">Same words, same flow, same photo source. Each option is led by one different decision. All three fonts were checked to draw every Yorùbá, Igbo and Hausa letter (ẹ ọ ṣ ị ụ ṅ ɓ ɗ ƙ ƴ). Open each file on its own to see it full size: <code>design/directions/a.html</code>, <code>b.html</code>, <code>c.html</code>.</p>
+<div class="board">
+  <figure>
+    <div class="frames"><div class="wide"><iframe src="directions/a.html" title="Direction A, desktop"></iframe></div><div class="phone"><iframe src="directions/a.html" title="Direction A, phone"></iframe></div></div>
+    <figcaption><b>A. The exercise book</b> (type-led)<br>
+    <b style="display:inline;font-size:inherit">Bets on:</b> study. A student's ruled exercise book, blue ballpoint ink, and Charis SIL, the book face SIL made for Bible translation. Calm, bookish, easy to read for long pages.<br>
+    <b style="display:inline;font-size:inherit">Gives up:</b> punch. It's the quietest of the three; the photo is small, and blue is ink rather than a big field.</figcaption>
+  </figure>
+  <figure>
+    <div class="frames"><div class="wide"><iframe src="directions/b.html" title="Direction B, desktop"></iframe></div><div class="phone"><iframe src="directions/b.html" title="Direction B, phone"></iframe></div></div>
+    <figcaption><b>B. The church hall</b> (photo-led)<br>
+    <b style="display:inline;font-size:inherit">Bets on:</b> belonging. A real class in session fills the screen; colours come from the hall (banquet-chair red, whitewashed walls) with the blue block rising out of it. Andika, SIL's literacy face, for clear reading at every age.<br>
+    <b style="display:inline;font-size:inherit">Gives up:</b> the six shortcuts move below the photo; it depends on good real photos for every page.</figcaption>
+  </figure>
+  <figure>
+    <div class="frames"><div class="wide"><iframe src="directions/c.html" title="Direction C, desktop"></iframe></div><div class="phone"><iframe src="directions/c.html" title="Direction C, phone"></iframe></div></div>
+    <figcaption><b>C. Blue and gilt</b> (colour-led)<br>
+    <b style="display:inline;font-size:inherit">Bets on:</b> the brand. A full field of Gospelar blue, like the app icon, with one ornament: the gilt fore-edge of a Bible on the photo and gold buttons. EB Garamond, the old-style face of printed Bibles and hymnals.<br>
+    <b style="display:inline;font-size:inherit">Gives up:</b> range. Long pages in solid blue get heavy, so later sections need a lighter ground; gold must stay rare to keep its meaning.</figcaption>
+  </figure>
+</div>
+<script>
+  // Scale each desktop frame to its box.
+  const fit = () => document.querySelectorAll('.wide').forEach(w => { w.firstElementChild.style.transform = `scale(${w.clientWidth / 1440})`; });
+  addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>
