@@ -168,3 +168,17 @@ owner before launch, or replace with GOFAMINT's own class photos.
   give the page its dark moments and members read in daylight on phones.
 - 31 Dec 2026: static HTML and CSS, no framework, because the site is
   content and its search ranking and speed come first.
+- 31 Dec 2026 (step 3): on phones the headline comes before the hero photo,
+  because the photo first pushed "Sunday School, in your pocket." to the
+  bottom of the first screen.
+- 31 Dec 2026 (step 3): drawn phone chrome (status bar "9:41", tab bar) is
+  dropped from the app page; the Library is shown with the real book covers
+  on a paper card instead, because the covers are the real thing and the
+  chrome was decoration.
+- 31 Dec 2026 (step 3): stock photos (classroom, coffee-table study, joined
+  hands, group with Bibles) are replaced by the two CC0 Nigerian church photos
+  and the site's own convention and leaders photos, cropped to remove their
+  broadcast caption bars. Closing blocks become the blue download band.
+- 31 Dec 2026 (step 3): the library marquee is a static list; "Learn more"
+  labels and count-up numbers are gone; the three app steps share the week
+  rail with numbers in the margin.

@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/logo.svg">
 <link rel="alternate icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
-<meta name="theme-color" content="#1A56DB">
+<meta name="theme-color" content="#1745C2">
 <meta property="og:title" content="Get the Gospelar app — Sunday School on your phone">
 <meta property="og:description" content="Download Gospelar for Android and iPhone: Sunday School lessons, the Gospel Hymn Book and Church Hymnal, the Holy Bible offline, quizzes and class tools — in English, Yorùbá, Igbo and Hausa. Free for students.">
 <meta property="og:url" content="https://www.gospelar.com/app">
@@ -18,125 +18,79 @@
 <meta property="og:image" content="https://www.gospelar.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-play-app" content="app-id=com.gospelar.app">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<!-- site:head -->
+<link rel="preload" href="/assets/fonts/eb-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/noto-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/gospelar.css">
+<script src="/assets/gospelar.js" defer></script>
+<!-- /site:head -->
 </head>
 <body>
-<a class="sr-only" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
+<!-- site:header -->
 <div class="announce">
   <div class="container">
     <span class="tag">New in the app</span>
-    <span>The Holy Bible now reads offline — plus the Church Hymnal and Sunday School videos.</span>
-    <a href="/app" class="btn btn-white">Get the app</a>
+    <span class="msg">The Holy Bible now reads offline — plus the Church Hymnal and Sunday School videos.</span>
+    <a href="/app">Get the app</a>
   </div>
 </div>
 
-<header class="site-header">
+<header class="site-header on-blue">
   <div class="container nav">
-    <a href="/" class="brand" aria-label="Gospelar home"><span class="brand-mark">G</span><span>Gospelar</span></a>
+    <a href="/" class="brand" aria-label="Gospelar home"><img src="/logo.svg" alt="" width="32" height="32"><span>Gospelar</span></a>
 
     <nav class="nav-menu" aria-label="Main">
       <div class="nav-item">
-        <button class="nav-trigger" aria-expanded="false" aria-haspopup="true">Product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="dropdown mega" role="menu">
-          <a class="dd-link" href="/app">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span>
-          <span><span class="dd-title">Mobile app</span><span class="dd-sub">Lessons, hymns, Bible &amp; quizzes — free for students</span></span>
-        </a>
-          <a class="dd-link" href="/#platform">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-          <span><span class="dd-title">Library</span><span class="dd-sub">Sunday School manual, hymn books, Holy Bible</span></span>
-        </a>
-          <a class="dd-link" href="/#walkthrough">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
-          <span><span class="dd-title">Teacher tools</span><span class="dd-sub">Attendance &amp; marks that work offline</span></span>
-        </a>
-          <a class="dd-link" href="https://church.gospelar.com">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V8M17 16v-8"/></svg></span>
-          <span><span class="dd-title">Church dashboard</span><span class="dd-sub">Engagement across your congregation</span></span>
-        </a>
-          <a class="dd-link" href="https://register.gospelar.com/">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg></span>
-          <span><span class="dd-title">Event registration</span><span class="dd-sub">Retreats, camps &amp; conventions</span></span>
-        </a>
-          <a class="dd-link" href="/#languages">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-          <span><span class="dd-title">Four languages</span><span class="dd-sub">English, Yorùbá, Igbo and Hausa</span></span>
-        </a>
-          <div class="dd-foot"><span>Free for students. Sign-in for teachers and church admins.</span><a class="link-arrow" href="/app">Get the app <span class="arrow">→</span></a></div>
+        <button class="nav-trigger" aria-expanded="false" aria-haspopup="true">Product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="dropdown mega">
+          <a class="dd-link" href="/app"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span><span><span class="dd-title">Mobile app</span><span class="dd-sub">Lessons, hymns, Bible &amp; quizzes — free for students</span></span></a>
+          <a class="dd-link" href="/#platform"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span><span class="dd-title">Library</span><span class="dd-sub">Sunday School manual, hymn books, Holy Bible</span></span></a>
+          <a class="dd-link" href="/#walkthrough"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><span><span class="dd-title">Teacher tools</span><span class="dd-sub">Attendance &amp; marks that work offline</span></span></a>
+          <a class="dd-link" href="https://church.gospelar.com"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V8M17 16v-8"/></svg></span><span><span class="dd-title">Church dashboard</span><span class="dd-sub">Engagement across your congregation</span></span></a>
+          <a class="dd-link" href="https://register.gospelar.com/"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg></span><span><span class="dd-title">Event registration</span><span class="dd-sub">Retreats, camps &amp; conventions</span></span></a>
+          <a class="dd-link" href="/#languages"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span><span class="dd-title">Four languages</span><span class="dd-sub">English, Yorùbá, Igbo and Hausa</span></span></a>
+          <div class="dd-foot"><span>Free for students. Sign-in for teachers and church admins.</span><a class="text-link" href="/app">Get the app</a></div>
         </div>
       </div>
       <a class="nav-link" href="/#walkthrough">How it works</a>
       <a class="nav-link" href="/about">About</a>
       <a class="nav-link" href="/#contact">Contact</a>
       <div class="nav-item">
-        <button class="nav-trigger" aria-expanded="false" aria-haspopup="true">Legal <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="dropdown" role="menu">
-          <a class="dd-link" href="/privacy">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span><span class="dd-title">Privacy Policy</span><span class="dd-sub">What we collect, how we use it, your rights</span></span>
-        </a>
-          <a class="dd-link" href="/terms">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-          <span><span class="dd-title">Terms &amp; Conditions</span><span class="dd-sub">The rules for using the Gospelar app and website</span></span>
-        </a>
+        <button class="nav-trigger" aria-expanded="false" aria-haspopup="true">Legal <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="dropdown">
+          <a class="dd-link" href="/privacy"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span><span class="dd-title">Privacy Policy</span><span class="dd-sub">What we collect, how we use it, your rights</span></span></a>
+          <a class="dd-link" href="/terms"><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span><span class="dd-title">Terms &amp; Conditions</span><span class="dd-sub">The rules for using the Gospelar app and website</span></span></a>
         </div>
       </div>
     </nav>
 
     <div class="nav-actions">
       <div class="nav-item hide-m">
-        <button class="nav-trigger btn btn-line btn-sm" aria-expanded="false" aria-haspopup="true">Sign in <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="dropdown right" role="menu">
-          <a class="dd-link" href="https://church.gospelar.com">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="m6 10 6-4 6 4"/><path d="M6 10v12h12V10"/><path d="M10 22v-5a2 2 0 0 1 4 0v5"/><path d="M2 22h20"/></svg></span>
-          <span><span class="dd-title">Church admin</span><span class="dd-sub">Per-church insights &amp; classes</span></span>
-        </a>
-          <a class="dd-link" href="https://admin.gospelar.com">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span><span class="dd-title">Main admin</span><span class="dd-sub">Content, approvals &amp; system</span></span>
-        </a>
-          <a class="dd-link" href="https://register.gospelar.com/">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg></span>
-          <span><span class="dd-title">Event registration</span><span class="dd-sub">Your tickets &amp; group bookings</span></span>
-        </a>
+        <button class="nav-trigger btn btn-light btn-sm" aria-expanded="false" aria-haspopup="true">Sign in <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="dropdown right">
+          <a class="dd-link" href="https://church.gospelar.com" data-leave><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="m6 10 6-4 6 4"/><path d="M6 10v12h12V10"/><path d="M10 22v-5a2 2 0 0 1 4 0v5"/><path d="M2 22h20"/></svg></span><span><span class="dd-title">Church admin</span><span class="dd-sub">Per-church insights &amp; classes</span></span></a>
+          <a class="dd-link" href="https://admin.gospelar.com" data-leave><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span><span class="dd-title">Main admin</span><span class="dd-sub">Content, approvals &amp; system</span></span></a>
+          <a class="dd-link" href="https://register.gospelar.com/" data-leave><span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg></span><span><span class="dd-title">Event registration</span><span class="dd-sub">Your tickets &amp; group bookings</span></span></a>
         </div>
       </div>
-      <a href="/app" class="btn btn-primary btn-sm hide-m">Get the app</a>
-      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <a href="/app" class="btn btn-gilt btn-sm hide-m">Get the app</a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Open menu" aria-controls="mobile-menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
 </header>
 
 <div class="mobile-panel" id="mobile-menu">
   <div class="m-group"><div class="m-label">Product</div>
-    <a class="dd-link" href="/app">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span>
-          <span><span class="dd-title">Mobile app</span><span class="dd-sub">Lessons, hymns, Bible &amp; quizzes — free for students</span></span>
-        </a>
-    <a class="dd-link" href="/#platform">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-          <span><span class="dd-title">Library</span><span class="dd-sub">Sunday School manual, hymn books, Holy Bible</span></span>
-        </a>
-    <a class="dd-link" href="/#walkthrough">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
-          <span><span class="dd-title">Teacher tools</span><span class="dd-sub">Attendance &amp; marks that work offline</span></span>
-        </a>
-    <a class="dd-link" href="https://church.gospelar.com">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V8M17 16v-8"/></svg></span>
-          <span><span class="dd-title">Church dashboard</span><span class="dd-sub">Engagement across your congregation</span></span>
-        </a>
-    <a class="dd-link" href="https://register.gospelar.com/">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg></span>
-          <span><span class="dd-title">Event registration</span><span class="dd-sub">Retreats, camps &amp; conventions</span></span>
-        </a>
-    <a class="dd-link" href="/#languages">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-          <span><span class="dd-title">Four languages</span><span class="dd-sub">English, Yorùbá, Igbo and Hausa</span></span>
-        </a>
+    <a class="dd-link" href="/app"><span><span class="dd-title">Mobile app</span><span class="dd-sub">Lessons, hymns, Bible &amp; quizzes — free for students</span></span></a>
+    <a class="dd-link" href="/#platform"><span><span class="dd-title">Library</span><span class="dd-sub">Sunday School manual, hymn books, Holy Bible</span></span></a>
+    <a class="dd-link" href="/#walkthrough"><span><span class="dd-title">Teacher tools</span><span class="dd-sub">Attendance &amp; marks that work offline</span></span></a>
+    <a class="dd-link" href="https://church.gospelar.com"><span><span class="dd-title">Church dashboard</span><span class="dd-sub">Engagement across your congregation</span></span></a>
+    <a class="dd-link" href="https://register.gospelar.com/"><span><span class="dd-title">Event registration</span><span class="dd-sub">Retreats, camps &amp; conventions</span></span></a>
+    <a class="dd-link" href="/#languages"><span><span class="dd-title">Four languages</span><span class="dd-sub">English, Yorùbá, Igbo and Hausa</span></span></a>
   </div>
   <div class="m-group"><div class="m-label">Company</div>
     <a class="dd-link" href="/#walkthrough"><span class="dd-title">How it works</span></a>
@@ -144,301 +98,228 @@
     <a class="dd-link" href="/#contact"><span class="dd-title">Contact</span></a>
   </div>
   <div class="m-group"><div class="m-label">Legal</div>
-    <a class="dd-link" href="/privacy">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span><span class="dd-title">Privacy Policy</span><span class="dd-sub">What we collect, how we use it, your rights</span></span>
-        </a>
-    <a class="dd-link" href="/terms">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-          <span><span class="dd-title">Terms &amp; Conditions</span><span class="dd-sub">The rules for using the Gospelar app and website</span></span>
-        </a>
+    <a class="dd-link" href="/privacy"><span><span class="dd-title">Privacy Policy</span><span class="dd-sub">What we collect, how we use it, your rights</span></span></a>
+    <a class="dd-link" href="/terms"><span><span class="dd-title">Terms &amp; Conditions</span><span class="dd-sub">The rules for using the Gospelar app and website</span></span></a>
   </div>
   <div class="m-group"><div class="m-label">Sign in</div>
-    <a class="dd-link" href="https://church.gospelar.com">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="m6 10 6-4 6 4"/><path d="M6 10v12h12V10"/><path d="M10 22v-5a2 2 0 0 1 4 0v5"/><path d="M2 22h20"/></svg></span>
-          <span><span class="dd-title">Church admin</span><span class="dd-sub">Per-church insights &amp; classes</span></span>
-        </a>
-    <a class="dd-link" href="https://admin.gospelar.com">
-          <span class="dd-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span><span class="dd-title">Main admin</span><span class="dd-sub">Content, approvals &amp; system</span></span>
-        </a>
+    <a class="dd-link" href="https://church.gospelar.com"><span><span class="dd-title">Church admin</span><span class="dd-sub">Per-church insights &amp; classes</span></span></a>
+    <a class="dd-link" href="https://admin.gospelar.com"><span><span class="dd-title">Main admin</span><span class="dd-sub">Content, approvals &amp; system</span></span></a>
   </div>
   <div class="m-cta">
-    <a href="/app" class="btn btn-primary btn-lg">Get the app</a>
-    <a href="https://register.gospelar.com/" class="btn btn-line btn-lg">Register for an event</a>
+    <a href="/app" class="btn">Get the app</a>
+    <a href="https://register.gospelar.com/" class="btn btn-line">Register for an event</a>
   </div>
 </div>
+<!-- /site:header -->
 
 <main id="main">
 
-<section class="hero app-hero">
-  <div class="hero-grid">
-    <div class="hero-panel">
-      <span class="kicker" style="color:#E3ECFD">Free for students · Android &amp; iPhone</span>
-      <h1 class="display" style="margin-top:14px">Get Gospelar.</h1>
+<section class="hero on-blue">
+  <div class="container hero-grid">
+    <div>
+      <p class="margin-note">Free for students · Android &amp; iPhone</p>
+      <h1 class="display">Get Gospelar.</h1>
       <p class="lead">This week’s lesson, the hymn books, the Holy Bible and your class — on your phone, in your language, even without data.</p>
-      <div class="get-row">
-        <div class="get-badge">
-          <div class="get-badges">
-          <a href="https://play.google.com/store/apps/details?id=com.gospelar.app" id="play-btn" aria-label="Get it on Google Play"><img src="/images/web/google-play.png" alt="Get it on Google Play" width="584" height="176"></a>
-            <a href="https://apps.apple.com/app/gospelar/id6830133954" id="ios-btn" aria-label="Download on the App Store"><img src="/images/web/app-store.png" alt="Download on the App Store" width="390" height="128"></a>
-          </div>
-          <small>Android 7.0 or newer · iOS 15.1 or newer (iPhone &amp; iPad)</small>
-        </div>
-        <div class="qr-card">
-          <img src="/images/web/qr-download.svg" alt="QR code to download Gospelar — opens Google Play or the App Store" width="92" height="92">
-          <div><b>On a computer?</b><span>Scan with your phone’s<br>camera to download.</span></div>
-        </div>
+      <div class="badges get-badges">
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.gospelar.app" id="play-btn"><img src="/images/web/google-play.png" alt="Get it on Google Play" width="162" height="48"></a>
+        <a class="badge" href="https://apps.apple.com/app/gospelar/id6830133954" id="ios-btn"><img src="/images/web/app-store.png" alt="Download on the App Store" width="144" height="48"></a>
       </div>
-      <div class="hero-notes">
-        <span>Already installed? <a href="gospelar://open">Open the app</a></span>
+      <p class="get-req">Android 7.0 or newer · iOS 15.1 or newer (iPhone &amp; iPad)</p>
+      <div class="qr-line">
+        <img src="/images/web/qr-download.svg" alt="QR code to download Gospelar — opens Google Play or the App Store" width="96" height="96">
+        <p><b>On a computer?</b> Scan with your phone’s camera to download.</p>
       </div>
+      <p class="get-open">Already installed? <a href="gospelar://open">Open the app</a></p>
     </div>
-
-    <div class="phone-stage" aria-label="The Gospelar app Library screen">
-      <div class="phone">
-        <div class="screen">
-          <div class="sb"><span>9:41</span><i></i><span>100%</span></div>
-          <div class="app-top"><b>Library</b><span>A</span></div>
-          <div class="app-sub">Tap any cover to open.</div>
-          <div class="feat">
-            <img src="/images/web/covers/sunday-school.webp" alt="" width="640" height="290">
-            <div><b>Sunday School Manual</b><small>Lessons for every age group</small></div>
-          </div>
-          <div class="covers">
-            <figure><img src="/images/web/covers/hymn-book.webp" alt="" loading="lazy" width="360" height="486"><figcaption>Gospel Hymn Book<small>Search &amp; sing</small></figcaption></figure>
-            <figure><img src="/images/web/covers/church-hymnal.webp" alt="" loading="lazy" width="360" height="486"><figcaption>Church Hymnal<small>By category</small></figcaption></figure>
-            <figure><img src="/images/web/covers/bible.webp" alt="" loading="lazy" width="360" height="486"><figcaption>Holy Bible<small>Read offline</small></figcaption></figure>
-            <figure><img src="/images/web/covers/victory.webp" alt="" loading="lazy" width="360" height="486"><figcaption>Victory Month<small>Daily prayer</small></figcaption></figure>
-          </div>
-          <div class="tabbar">
-            <span class="on"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Library</span>
-            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M10 4h4"/><path d="m6 10 6-4 6 4"/><path d="M6 10v12h12V10"/><path d="M10 22v-5a2 2 0 0 1 4 0v5"/><path d="M2 22h20"/></svg>Home</span>
-            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>Progress</span>
-            <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Profile</span>
-          </div>
-        </div>
+    <figure class="library-card gilt gilt-draw" aria-label="The Gospelar app Library screen">
+      <div class="lib-top"><b>Library</b><span>Tap any cover to open.</span></div>
+      <div class="lib-feat">
+        <img src="/images/web/covers/sunday-school.webp" alt="" width="640" height="290">
+        <div><b>Sunday School Manual</b><small>Lessons for every age group</small></div>
       </div>
-      <span class="stage-tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"/><path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"/><path d="M5 13a10 10 0 0 1 5.24-2.76"/><path d="m2 2 20 20"/></svg>Works without data</span>
-    </div>
+      <ul class="lib-covers">
+        <li><img src="/images/web/covers/hymn-book.webp" alt="" width="360" height="486"><b>Gospel Hymn Book</b><small>Search &amp; sing</small></li>
+        <li><img src="/images/web/covers/church-hymnal.webp" alt="" width="360" height="486"><b>Church Hymnal</b><small>By category</small></li>
+        <li><img src="/images/web/covers/bible.webp" alt="" width="360" height="486"><b>Holy Bible</b><small>Read offline</small></li>
+        <li><img src="/images/web/covers/victory.webp" alt="" width="360" height="486"><b>Victory Month</b><small>Daily prayer</small></li>
+      </ul>
+      <p class="lib-tag">Works without data</p>
+    </figure>
   </div>
 </section>
 
-<div class="req">
-  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><div><b>Free for students</b><span>No card needed</span></div></div>
-  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg><div><b>Android 7.0+ · iOS 15.1+</b><span>Most Android phones, iPhone &amp; iPad</span></div></div>
-  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 4.17-2.65"/><path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76"/><path d="M16.85 11.25a10 10 0 0 1 2.22 1.68"/><path d="M5 13a10 10 0 0 1 5.24-2.76"/><path d="m2 2 20 20"/></svg><div><b>Works offline</b><span>Syncs when you’re back online</span></div></div>
-  <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><div><b>Four languages</b><span>English · Yorùbá · Igbo · Hausa</span></div></div>
+<div class="container">
+  <ul class="facts four">
+    <li><b>Free for students</b><span>No card needed</span></li>
+    <li><b>Android 7.0+ · iOS 15.1+</b><span>Most Android phones, iPhone &amp; iPad</span></li>
+    <li><b>Works offline</b><span>Syncs when you’re back online</span></li>
+    <li><b>Four languages</b><span>English · Yorùbá · Igbo · Hausa</span></li>
+  </ul>
 </div>
 
-<section class="section bg-cream">
-  <div class="container">
-    <div class="section-head" data-reveal style="--d:0s">
-      <span class="kicker">What’s inside</span>
-      <h2 class="h2">One app for the whole of Sunday School.</h2>
-      <p class="lead">Everything a student, teacher or church leader needs each week — in one place.</p>
-    </div>
-    <div class="inside-grid">
-      
-      <div class="inside" data-reveal style="--d:0s">
-        <span class="ii"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-        <h3 class="h4">Weekly lessons</h3>
-        <p>The full quarter for Children, Intermediate, Youth and Adult — background, lesson parts, memory verse and questions.</p>
+<section class="section on-sunken">
+  <div class="container hymn">
+    <div class="margin"><p class="margin-note">What’s inside</p></div>
+    <div class="main">
+      <div class="section-head arrive">
+        <h2 class="h2">One app for the whole of Sunday School.</h2>
+        <p class="lead">Everything a student, teacher or church leader needs each week — in one place.</p>
       </div>
-      
-      <div class="inside" data-reveal style="--d:0s">
-        <span class="ii"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
-        <h3 class="h4">Daily devotionals</h3>
-        <p>Seven readings a week tied to Sunday’s lesson, each with a prayer, a reflection and something to apply.</p>
-      </div>
-      
-      <div class="inside" data-reveal style="--d:0s">
-        <span class="ii"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-        <h3 class="h4">Two hymn books</h3>
-        <p>The Gospel Hymn Book and the Church Hymnal, searchable by number or first line, in your language.</p>
-      </div>
-      
-      <div class="inside" data-reveal style="--d:0s">
-        <span class="ii"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M12 6v8M9 9h6"/></svg></span>
-        <h3 class="h4">The Holy Bible, offline</h3>
-        <p>King James Version built in; ASV, WEB, BBE and the Yorùbá, Igbo and Hausa Bibles download once.</p>
-      </div>
-      
-      <div class="inside" data-reveal style="--d:0s">
-        <span class="ii"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
-        <h3 class="h4">Quizzes and leaderboards</h3>
-        <p>A short quiz after every lesson, with points and a friendly class leaderboard.</p>
-      </div>
-      
-      <div class="inside" data-reveal style="--d:0s">
-        <span class="ii"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span>
-        <h3 class="h4">Sunday School videos</h3>
-        <p>Teaching videos for every age group, ready to watch in the app.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section-head" data-reveal style="--d:0s">
-      <span class="kicker">Get started</span>
-      <h2 class="h2">Up and running in three steps.</h2>
-    </div>
-    <div class="steps3">
-      <div class="s3" data-reveal style="--d:0s">
-        <div class="num">1</div>
-        <h3 class="h4">Install the app</h3>
-        <p>Tap Google Play on Android or the App Store on iPhone and iPad — or scan the QR code from a computer.</p>
-      </div>
-      <div class="s3" data-reveal style="--d:0.06s">
-        <div class="num">2</div>
-        <h3 class="h4">Create your account</h3>
-        <p>Students sign up with an email address. Teachers choose <b>Teacher</b> and enter the invite code from their church admin.</p>
-      </div>
-      <div class="s3" data-reveal style="--d:0.12s">
-        <div class="num">3</div>
-        <h3 class="h4">Pick your language and class</h3>
-        <p>Choose English, Yorùbá, Igbo or Hausa in Settings, open this week’s lesson and you’re ready.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section bg-sky">
-  <div class="container split">
-    <div data-reveal style="--d:0s">
-      <span class="kicker">For teachers and church leaders</span>
-      <h2 class="h2">Your class and your church, in the same app.</h2>
-      <p class="lead">Teachers mark attendance and award marks right in the app — even with no network. Church admins follow it all from the church dashboard.</p>
-      <ul class="ticks">
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><div><b>Attendance in seconds</b><span>Tap who’s present, award marks for memory verses and answers.</span></div></li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg><div><b>Saves offline, syncs later</b><span>Nothing is lost when the network drops during class.</span></div></li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V8M17 16v-8"/></svg><div><b>Church dashboard</b><span>Attendance, top learners and lesson completion for the whole church.</span></div></li>
+      <ul class="ruled">
+        <li class="arrive"><h3 class="h3">Weekly lessons</h3><p>The full quarter for Children, Intermediate, Youth and Adult — background, lesson parts, memory verse and questions.</p></li>
+        <li class="arrive"><h3 class="h3">Daily devotionals</h3><p>Seven readings a week tied to Sunday’s lesson, each with a prayer, a reflection and something to apply.</p></li>
+        <li class="arrive"><h3 class="h3">Two hymn books</h3><p>The Gospel Hymn Book and the Church Hymnal, searchable by number or first line, in your language.</p></li>
+        <li class="arrive"><h3 class="h3">The Holy Bible, offline</h3><p>King James Version built in; ASV, WEB, BBE and the Yorùbá, Igbo and Hausa Bibles download once.</p></li>
+        <li class="arrive"><h3 class="h3">Quizzes and leaderboards</h3><p>A short quiz after every lesson, with points and a friendly class leaderboard.</p></li>
+        <li class="arrive"><h3 class="h3">Sunday School videos</h3><p>Teaching videos for every age group, ready to watch in the app.</p></li>
       </ul>
-      <div class="cta-actions">
-        <a href="https://church.gospelar.com" class="btn btn-primary">Open the church dashboard</a>
-        <a href="mailto:askgospelars@gmail.com" class="text-link">Bring Gospelar to your church <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-      </div>
     </div>
-    <div class="split-img" data-reveal style="--d:0.08s"><img src="/images/web/kids-class.webp" alt="A Sunday School class studying together" loading="lazy" width="612" height="408"></div>
   </div>
 </section>
 
 <section class="section">
-  <div class="container faq-layout">
-    <div data-reveal style="--d:0s">
-      <span class="kicker">Questions</span>
-      <h2 class="h2" style="margin-top:10px">Frequently asked questions</h2>
-      <p class="lead muted" style="margin-top:16px">Can’t find your answer? <a class="text-link blue" href="https://wa.me/27639272097" target="_blank" rel="noopener">WhatsApp us</a> or email <a class="text-link blue" href="mailto:askgospelars@gmail.com">askgospelars@gmail.com</a>.</p>
-    </div>
-    <div class="faq">
-      
-      <details open>
-        <summary>Is Gospelar free?<span class="pm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">Yes — Gospelar is free for students. Download it from Google Play and sign up with your email address.</div>
-      </details>
-      
-      <details>
-        <summary>Does it work without internet?<span class="pm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">Yes. Lessons, hymns and the King James Bible work offline once they’ve been opened, and teachers can mark attendance with no network. Everything syncs automatically when you’re back online.</div>
-      </details>
-      
-      <details>
-        <summary>Which languages are available?<span class="pm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">English, Yorùbá, Igbo and Hausa. Change the language in Settings and every screen, lesson and notification follows.</div>
-      </details>
-      
-      <details>
-        <summary>Is there an iPhone version?<span class="pm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">Yes. Gospelar is on the App Store for iPhone and iPad — <a href="https://apps.apple.com/app/gospelar/id6830133954">download it here</a>.</div>
-      </details>
-      
-      <details>
-        <summary>I’m a teacher. How do I join my church?<span class="pm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">When you create your account, choose <b>Teacher</b> and enter the invite code your church admin gave you. Your church admin approves your account, and then you can sign in and create your classes.</div>
-      </details>
-      
-      <details>
-        <summary>I forgot my password. What do I do?<span class="pm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">Contact your church admin or Gospelar support. They can reset it and give you a temporary password — then change it in the app under <b>Settings → Change Password</b>.</div>
-      </details>
-      
-      <details>
-        <summary>What happens to my data?<span class="pm"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">We never show ads or sell your data. Your scores are only visible to your teacher and church admin. Read the full <a href="/privacy">Privacy Policy</a>.</div>
-      </details>
+  <div class="container hymn">
+    <div class="margin"><p class="margin-note">Get started</p></div>
+    <div class="main">
+      <div class="section-head arrive">
+        <h2 class="h2">Up and running in three steps.</h2>
+      </div>
+      <ol class="week steps">
+        <li><span class="when">1</span><div><h3 class="h3">Install the app</h3><p>Tap Google Play on Android or the App Store on iPhone and iPad — or scan the QR code from a computer.</p></div></li>
+        <li><span class="when">2</span><div><h3 class="h3">Create your account</h3><p>Students sign up with an email address. Teachers choose <b>Teacher</b> and enter the invite code from their church admin.</p></div></li>
+        <li><span class="when">3</span><div><h3 class="h3">Pick your language and class</h3><p>Choose English, Yorùbá, Igbo or Hausa in Settings, open this week’s lesson and you’re ready.</p></div></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="section-sm">
-  <div class="container">
-    <div class="cta" data-reveal style="--d:0s">
-      <div class="cta-copy">
-        <h2 class="h1">Sunday School, in your pocket.</h2>
-        <p>Free for students. Download Gospelar on Android or iPhone today.</p>
-        <div class="cta-actions">
-          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.gospelar.app" aria-label="Get it on Google Play"><img src="/images/web/google-play.png" alt="Get it on Google Play" loading="lazy"></a>
-          <a class="store-badge" href="https://apps.apple.com/app/gospelar/id6830133954" aria-label="Download on the App Store"><img src="/images/web/app-store.png" alt="Download on the App Store" loading="lazy"></a>
-          <a href="https://wa.me/27639272097" target="_blank" rel="noopener" class="btn btn-ink">Need help? WhatsApp us</a>
-        </div>
+<section class="section on-blue">
+  <div class="container split">
+    <div>
+      <p class="margin-note">For teachers and church leaders</p>
+      <h2 class="h2 arrive">Your class and your church, in the same app.</h2>
+      <p class="lead">Teachers mark attendance and award marks right in the app — even with no network. Church admins follow it all from the church dashboard.</p>
+      <ul class="ruled ticks">
+        <li><b>Attendance in seconds</b><span>Tap who’s present, award marks for memory verses and answers.</span></li>
+        <li><b>Saves offline, syncs later</b><span>Nothing is lost when the network drops during class.</span></li>
+        <li><b>Church dashboard</b><span>Attendance, top learners and lesson completion for the whole church.</span></li>
+      </ul>
+      <div class="actions">
+        <a href="https://church.gospelar.com" class="btn btn-gilt" data-leave>Open the church dashboard</a>
+        <a href="mailto:askgospelars@gmail.com" class="btn btn-light">Bring Gospelar to your church</a>
       </div>
-      <div class="cta-img"><img src="/images/web/group-bibles.webp" alt="Young people reading the Bible together" loading="lazy" width="612" height="408"></div>
+    </div>
+    <figure class="split-photo gilt gilt-scroll">
+      <img src="/images/photos/convention-1000.webp" srcset="/images/photos/convention-640.webp 640w, /images/photos/convention-1000.webp 1000w" sizes="(max-width: 860px) 100vw, 42vw" alt="Women singing and praying together at a church convention" width="1000" height="560" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container hymn">
+    <div class="margin"><p class="margin-note">Questions</p></div>
+    <div class="main">
+      <div class="section-head arrive">
+        <h2 class="h2">Frequently asked questions</h2>
+        <p class="lead">Can’t find your answer? <a class="text-link" href="https://wa.me/27639272097" target="_blank" rel="noopener">WhatsApp us</a> or email <a class="text-link" href="mailto:askgospelars@gmail.com">askgospelars@gmail.com</a>.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Is Gospelar free?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Yes — Gospelar is free for students. Download it from Google Play and sign up with your email address.</p></div>
+        </details>
+        <details>
+          <summary>Does it work without internet?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Yes. Lessons, hymns and the King James Bible work offline once they’ve been opened, and teachers can mark attendance with no network. Everything syncs automatically when you’re back online.</p></div>
+        </details>
+        <details>
+          <summary>Which languages are available?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>English, Yorùbá, Igbo and Hausa. Change the language in Settings and every screen, lesson and notification follows.</p></div>
+        </details>
+        <details>
+          <summary>Is there an iPhone version?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Yes. Gospelar is on the App Store for iPhone and iPad — <a class="text-link" href="https://apps.apple.com/app/gospelar/id6830133954">download it here</a>.</p></div>
+        </details>
+        <details>
+          <summary>I’m a teacher. How do I join my church?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>When you create your account, choose <b>Teacher</b> and enter the invite code your church admin gave you. Your church admin approves your account, and then you can sign in and create your classes.</p></div>
+        </details>
+        <details>
+          <summary>I forgot my password. What do I do?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>Contact your church admin or Gospelar support. They can reset it and give you a temporary password — then change it in the app under <b>Settings → Change Password</b>.</p></div>
+        </details>
+        <details>
+          <summary>What happens to my data?<span class="plus" aria-hidden="true"></span></summary>
+          <div class="answer"><p>We never show ads or sell your data. Your scores are only visible to your teacher and church admin. Read the full <a class="text-link" href="/privacy">Privacy Policy</a>.</p></div>
+        </details>
+      </div>
     </div>
   </div>
 </section>
+
+<section class="section-sm on-blue">
+  <div class="container download">
+    <div>
+      <h2 class="h2">Sunday School, in your pocket.</h2>
+      <p class="lead">Free for students. Download Gospelar on Android or iPhone today.</p>
+      <div class="badges">
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.gospelar.app"><img src="/images/web/google-play.png" alt="Get it on Google Play" width="162" height="48" loading="lazy"></a>
+        <a class="badge" href="https://apps.apple.com/app/gospelar/id6830133954"><img src="/images/web/app-store.png" alt="Download on the App Store" width="144" height="48" loading="lazy"></a>
+        <a href="https://wa.me/27639272097" target="_blank" rel="noopener" class="btn btn-light">Need help? WhatsApp us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
+<!-- site:footer -->
 <footer class="site-footer">
   <div class="container">
-    <div class="foot-top">
-      <div class="foot-about">
-        <a href="/" class="brand"><span class="brand-mark">G</span><span>Gospelar</span></a>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="/" class="brand"><img src="/logo.svg" alt="" width="32" height="32"><span>Gospelar</span></a>
         <p>The official Gospelar Sunday School companion — weekly lessons, hymns and class management for students, teachers and church administrators across the global church family.</p>
-        <div class="foot-social">
-          <a href="https://www.facebook.com/share/1AEUUBRjdc/?mibextid=wwXIfr" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.07a10 10 0 1 0-11.56 9.88v-7H7.9v-2.88h2.54V9.86c0-2.5 1.5-3.9 3.78-3.9 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.88h-2.33v7A10 10 0 0 0 22 12.07Z"/></svg></a>
-          <a href="https://x.com/gospelar_app?s=21" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21l-6.49 7.41L22 22h-6.797l-4.71-6.166L4.96 22H2.2l7-7.997L1.5 2h6.92l4.27 5.65L18.244 2Zm-1.18 18.32h1.654L7.012 3.6H5.243l11.821 16.72Z"/></svg></a>
-          <a href="https://www.instagram.com/gospelar_?igsh=MTBiNm9kcjQ4MDA0Mw%3D%3D&utm_source=qr" aria-label="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-          <a href="https://wa.me/27639272097" aria-label="WhatsApp" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.4 17.7L2 22l4.4-1.4A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.6.8.8-2.6-.2-.3a9 9 0 1 1 7 3.7Zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.2-.7.9-.9 1.1-.3.1-.6 0a7.3 7.3 0 0 1-3.6-3.2c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.3 5.4 5.4 0 0 0 1.1 2.8 12.1 12.1 0 0 0 4.7 4.1c2.8 1.1 2.8.7 3.3.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg></a>
-        </div>
-        <div class="foot-stores">
-          <a href="https://play.google.com/store/apps/details?id=com.gospelar.app" aria-label="Get it on Google Play"><img src="/images/web/google-play.png" alt="Get it on Google Play" loading="lazy"></a>
-          <a href="https://apps.apple.com/app/gospelar/id6830133954" aria-label="Download on the App Store"><img src="/images/web/app-store.png" alt="Download on the App Store" loading="lazy"></a>
+        <ul class="footer-social" aria-label="Gospelar on social media">
+          <li><a href="https://www.facebook.com/share/1AEUUBRjdc/?mibextid=wwXIfr" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.07a10 10 0 1 0-11.56 9.88v-7H7.9v-2.88h2.54V9.86c0-2.5 1.5-3.9 3.78-3.9 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.88h-2.33v7A10 10 0 0 0 22 12.07Z"/></svg></a></li>
+          <li><a href="https://x.com/gospelar_app?s=21" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2H21l-6.49 7.41L22 22h-6.797l-4.71-6.166L4.96 22H2.2l7-7.997L1.5 2h6.92l4.27 5.65L18.244 2Zm-1.18 18.32h1.654L7.012 3.6H5.243l11.821 16.72Z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/gospelar_?igsh=MTBiNm9kcjQ4MDA0Mw%3D%3D&amp;utm_source=qr" aria-label="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+          <li><a href="https://wa.me/27639272097" aria-label="WhatsApp" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.4 17.7L2 22l4.4-1.4A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.6.8.8-2.6-.2-.3a9 9 0 1 1 7 3.7Zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.2-.7.9-.9 1.1-.3.1-.6 0a7.3 7.3 0 0 1-3.6-3.2c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.3 5.4 5.4 0 0 0 1.1 2.8 12.1 12.1 0 0 0 4.7 4.1c2.8 1.1 2.8.7 3.3.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg></a></li>
+        </ul>
+        <div class="badges">
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.gospelar.app"><img src="/images/web/google-play.png" alt="Get it on Google Play" width="135" height="40" loading="lazy"></a>
+          <a class="badge" href="https://apps.apple.com/app/gospelar/id6830133954"><img src="/images/web/app-store.png" alt="Download on the App Store" width="120" height="40" loading="lazy"></a>
         </div>
       </div>
-      <div class="foot-col"><h4>Product</h4><ul>
+      <div class="footer-col"><h3>Product</h3><ul>
         <li><a href="/app">Mobile app</a></li>
         <li><a href="/#platform">Library</a></li>
         <li><a href="/#walkthrough">Teacher tools</a></li>
         <li><a href="/#languages">Languages</a></li>
       </ul></div>
-      <div class="foot-col"><h4>For churches</h4><ul>
+      <div class="footer-col"><h3>For churches</h3><ul>
         <li><a href="https://church.gospelar.com">Church dashboard</a></li>
         <li><a href="https://register.gospelar.com/">Event registration</a></li>
         <li><a href="https://admin.gospelar.com">Main admin</a></li>
         <li><a href="mailto:askgospelars@gmail.com">Bring Gospelar to your church</a></li>
       </ul></div>
-      <div class="foot-col"><h4>Company</h4><ul>
+      <div class="footer-col"><h3>Company</h3><ul>
         <li><a href="/about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
         <li><a href="https://wa.me/27639272097" target="_blank" rel="noopener">WhatsApp us</a></li>
       </ul></div>
-      <div class="foot-col"><h4>Legal</h4><ul>
+      <div class="footer-col"><h3>Legal</h3><ul>
         <li><a href="/privacy">Privacy policy</a></li>
         <li><a href="/terms">Terms &amp; conditions</a></li>
       </ul></div>
     </div>
-    <div class="foot-bottom">
-      <div>© <span data-year>2026</span> Gospelar · GOFAMINT Sunday School. All rights reserved.</div>
+    <div class="footer-base">
+      <span>© <span data-year>2026</span> Gospelar · GOFAMINT Sunday School. All rights reserved.</span>
       <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms &amp; Conditions</a><a href="mailto:askgospelars@gmail.com">askgospelars@gmail.com</a></nav>
     </div>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
-</body>
-</html>
-
+<!-- /site:footer -->
 <script>
   // On a phone that arrived by tapping a link (or by scanning the QR code,
   // which adds ?dl=1), go straight to that phone's store.
@@ -451,3 +332,5 @@
     if (btn) setTimeout(function () { window.location.href = document.getElementById(btn).href; }, 600);
   })();
 </script>
+</body>
+</html>
