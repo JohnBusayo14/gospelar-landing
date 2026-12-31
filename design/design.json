@@ -1,0 +1,101 @@
+{
+  "name": "gospelar.com",
+  "subject": "The website of Gospelar, the Sunday School app for GOFAMINT churches (lessons, two hymn books, the Bible offline, quizzes, attendance) in English, Yorùbá, Igbo and Hausa; its one job is to get members to install the app.",
+  "signature": "The gilt edge: a thin, finely striped gold edge on the side of photographs and blue chapter blocks, like the gilded fore-edge of a closed Bible's pages. It draws itself down once when it first appears. It is the only ornament on the site.",
+  "refusals": [
+    "No gradients, glows or glass. The blue is solid, like the app icon; the only striped fill is the gilt edge itself.",
+    "No icon-in-a-box feature cards or rows of three equal cards. The product is books and lessons, so features are lists, real covers and real screens, given unequal space.",
+    "Gold never carries text on a light ground and never marks anything that isn't an action or the gilt edge. Kept rare, it keeps its meaning (and its contrast)."
+  ],
+  "deliberate": {
+    "colour-gradient": "The only gradient is repeating-linear-gradient for the gilt edge's page stripes (the signature) and, in the style guide, the exercise of it. No decorative gradient fills.",
+    "copy-mannered": "The owner asked to keep the site's existing wording word for word, including its em dashes.",
+    "copy-template-chrome": "Middots in the hero card list the four age groups and languages exactly as the owner wrote them; decorative arrows on buttons were removed."
+  },
+  "type": {
+    "display": {
+      "family": "EB Garamond",
+      "fallback": "Garamond, 'Times New Roman', serif",
+      "source": "Google Fonts, self-hosted (assets/fonts), SIL Open Font License 1.1; weight 500 and 500 italic"
+    },
+    "text": {
+      "family": "Noto Sans",
+      "fallback": "'Segoe UI', Roboto, Arial, sans-serif",
+      "source": "Google Fonts, self-hosted (assets/fonts), SIL Open Font License 1.1; variable 400 to 600"
+    },
+    "mono": {
+      "family": "Noto Sans",
+      "fallback": "ui-monospace, monospace",
+      "source": "No monospace: the site shows no code. Tabular figures come from Noto Sans (font-variant-numeric: tabular-nums)."
+    },
+    "sizes": [13, 15, 17, 21, 28, 40, 60, 96],
+    "base": 17,
+    "leading": {
+      "text": 1.6,
+      "display": 1.02
+    },
+    "measure": 66,
+    "fluid_from": 40
+  },
+  "color": {
+    "palette": {
+      "harmony": "complementary: Gospelar blue against Bible gilt",
+      "source": "Started from figma-53 'Cobalt sky' (analogous blues) and moved by the subject: the primary is the app icon's blue (#1644E1), the field is the same blue a step deeper so white text passes AA, and the complement is the gilt fore-edge of a Bible (#E2B654) instead of the combination's sky tint. The ground is page white tinted a trace toward the blue.",
+      "ground": {
+        "hue": 264,
+        "chroma": 0.008,
+        "lightness": 0.978
+      },
+      "ink": {
+        "hue": 272,
+        "chroma": 0.062,
+        "lightness": 0.23
+      },
+      "primary": {
+        "hue": 264,
+        "chroma": 0.22,
+        "lightness": 0.49
+      },
+      "secondary": {
+        "hue": 264,
+        "chroma": 0.2,
+        "lightness": 0.45
+      },
+      "highlight": {
+        "hue": 85,
+        "chroma": 0.126,
+        "lightness": 0.797
+      }
+    },
+    "extra": {
+      "field-deep": {"hue": 265, "chroma": 0.162, "lightness": 0.356},
+      "gilt-shade": {"hue": 82, "chroma": 0.124, "lightness": 0.713},
+      "on-field": {"hue": 269, "chroma": 0.042, "lightness": 0.901}
+    },
+    "semantic": {
+      "good": 150,
+      "warn": 60,
+      "bad": 27,
+      "info": 250
+    },
+    "chart": 0,
+    "modes": ["light"]
+  },
+  "space": {
+    "base": 4,
+    "steps": [1, 2, 3, 4, 6, 8, 12, 16, 24, 32]
+  },
+  "radius": {
+    "sm": 2,
+    "md": 4,
+    "lg": 8
+  },
+  "shadow": "hairline",
+  "motion": {
+    "press": 80,
+    "fast": 150,
+    "base": 200,
+    "slow": 360,
+    "ease": "cubic-bezier(.2,.8,.2,1)"
+  }
+}
