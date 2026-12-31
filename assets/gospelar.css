@@ -75,6 +75,8 @@ p > .text-link:only-child, .text-link.solo { display: inline-flex; align-items: 
 .btn-gilt { --btn-bg: var(--highlight); --btn-fg: var(--on-highlight); --btn-bg-hover: var(--highlight-300); }
 .btn-light { --btn-bg: transparent; --btn-fg: #fff; --btn-bg-hover: rgb(255 255 255 / .12); --btn-ring: inset 0 0 0 1.5px rgb(255 255 255 / .75); }
 .on-blue .btn:focus-visible, .on-blue a:focus-visible, .on-blue button:focus-visible, .on-blue summary:focus-visible { outline-color: #fff; }
+/* Paper surfaces inside blue (menus, cards) go back to the blue ring */
+.on-blue .dropdown a:focus-visible, .on-blue .lesson-card :focus-visible, .on-blue .library-card :focus-visible, .on-blue .lang-board :focus-visible { outline-color: var(--focus); }
 
 /* Busy: full opacity, spinner beside the label, same width */
 .spin { width: 1em; height: 1em; flex: none; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: spin .7s linear infinite; }
@@ -114,6 +116,7 @@ p > .text-link:only-child, .text-link.solo { display: inline-flex; align-items: 
 .announce .msg { flex: 1; min-width: 0; }
 .announce a { color: #fff; font-weight: 600; white-space: nowrap; text-underline-offset: .22em; display: inline-flex; align-items: center; min-height: 44px; }
 .announce a:hover { text-decoration-thickness: 2px; }
+.announce a:focus-visible { outline-color: #fff; }
 @media (max-width: 720px) { .announce .tag { display: none; } .announce .container { font-size: var(--text-0); gap: var(--space-3); } }
 
 /* ── Header and navigation ───────────────────────────────────────────── */
@@ -263,6 +266,7 @@ p > .text-link:only-child, .text-link.solo { display: inline-flex; align-items: 
 .tab:focus-visible, .tab.is-focus { outline-offset: -3px; }
 .tab[aria-selected="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--accent); }
 .tabpanel[hidden] { display: none; }
+.tabpanel:focus-visible { outline-offset: 6px; }
 
 /* The week: steps in the margin rail (the page's one scroll scene) */
 .week { list-style: none; margin: 0; padding: 0 0 0 var(--space-8); position: relative; }
@@ -528,3 +532,9 @@ p > .text-link:only-child, .text-link.solo { display: inline-flex; align-items: 
 .prose { scroll-margin-top: var(--space-24); }
 .prose h2[id] { scroll-margin-top: calc(var(--header-h) + var(--space-6)); }
 .steps > li { grid-template-columns: var(--space-12) minmax(0, 1fr); }
+
+/* Very narrow screens (320–400px, or large zoom): long labels wrap, leads step down */
+@media (max-width: 400px) {
+  .btn { white-space: normal; text-align: center; padding-block: var(--space-2); }
+  .lead, .creed p:not(.margin-note) { font-size: var(--text-2); line-height: var(--text-2-line); }
+}

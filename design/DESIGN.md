@@ -182,3 +182,10 @@ owner before launch, or replace with GOFAMINT's own class photos.
 - 31 Dec 2026 (step 3): the library marquee is a static list; "Learn more"
   labels and count-up numbers are gone; the three app steps share the week
   rail with numbers in the margin.
+- 31 Dec 2026 (step 4): the share image /og.png is drawn from design/og.html
+  (1200x630, captured with headless Chrome) so it stays in the identity.
+- 31 Dec 2026 (step 4): paper surfaces inside blue (menus, cards) use the
+  blue focus ring; the deep-blue announcement link uses white. Escape returns
+  focus to the menu button.
+- 31 Dec 2026 (step 4): the hero photo is preloaded only at desktop widths,
+  where it is in the first screen; on phones it sits below the shortcuts.

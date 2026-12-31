@@ -54,7 +54,9 @@
   }
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
+    var inMenu = document.activeElement && document.activeElement.closest && document.activeElement.closest('.nav-item.open');
     closeAll();
+    if (inMenu) { var t = inMenu.querySelector('.nav-trigger'); if (t) t.focus(); }
     if (document.body.classList.contains('menu-open')) { setMenu(false); if (toggle) toggle.focus(); }
   });
 
