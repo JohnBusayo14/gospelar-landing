@@ -1,4 +1,5 @@
-// gospelar.com: site behaviour. No dependencies, no motion (motion lives in CSS).
+// gospelar.com: site behaviour. No dependencies. Scroll motion lives in CSS; the only
+// scripted motion is the hero card changing language (paused off screen, stoppable).
 // Everything here is an enhancement: without it the pages read in full, the
 // FAQ opens (native <details>) and every link works.
 (function () {
@@ -122,6 +123,37 @@
     }, { rootMargin: '-20% 0px -70% 0px' });
     Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) tio.observe(el); });
   }
+
+  // Hero card: the lesson title changes language, as the app does.
+  // Only with motion allowed; pauses off screen; the button stops it (WCAG 2.2.2).
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-cycle]').forEach(function (box) {
+    var items = box.querySelectorAll('[data-cycle-item]');
+    var btn = box.querySelector('[data-cycle-toggle]');
+    var line = items.length ? items[0].parentNode : null;
+    if (still || items.length < 2 || !btn || !('IntersectionObserver' in window)) return;
+    var i = 0, timer = null, paused = false, inView = false;
+    line.classList.add('is-live');
+    btn.hidden = false;
+    function show(n) {
+      items[i].classList.remove('on'); items[i].classList.add('off');
+      var prev = items[i];
+      setTimeout(function () { prev.classList.remove('off'); }, 450);
+      i = n % items.length; items[i].classList.add('on');
+    }
+    function run() {
+      if (timer) { clearInterval(timer); timer = null; }
+      if (!paused && inView && !document.hidden) timer = setInterval(function () { show(i + 1); }, 2600);
+    }
+    btn.addEventListener('click', function () {
+      paused = !paused;
+      btn.setAttribute('aria-pressed', String(paused));
+      btn.setAttribute('aria-label', paused ? 'Play the language change' : 'Pause the language change');
+      run();
+    });
+    new IntersectionObserver(function (e) { inView = e[0].isIntersecting; run(); }).observe(box);
+    document.addEventListener('visibilitychange', run);
+  });
 
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

@@ -538,3 +538,95 @@ p > .text-link:only-child, .text-link.solo { display: inline-flex; align-items: 
   .btn { white-space: normal; text-align: center; padding-block: var(--space-2); }
   .lead, .creed p:not(.margin-note) { font-size: var(--text-2); line-height: var(--text-2-line); }
 }
+
+/* ── Round 2: less text, more pictures, more motion ──────────────────── */
+/* Hero card: the lesson title changes language (the app's own job).
+   Without JS or with reduced motion only English shows; the pause button
+   appears only when the change is running (WCAG 2.2.2). */
+.lc-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.lc-pause { flex: none; width: 44px; height: 44px; display: grid; place-items: center; margin: -12px -14px -12px 0; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--text-muted); cursor: pointer; transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out); }
+.lc-pause:hover { background: var(--sunken); color: var(--text); }
+.lc-pause:active { transform: scale(.94); }
+.lc-pause .i-play { display: none; }
+.lc-pause[aria-pressed="true"] .i-pause { display: none; }
+.lc-pause[aria-pressed="true"] .i-play { display: inline; }
+.lc-pause[hidden] { display: none; }
+.cycle > span:not(.on) { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .cycle.is-live { display: grid; }
+  .cycle.is-live > span { grid-area: 1 / 1; opacity: 0; transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out); }
+  .cycle.is-live > span.on, .cycle.is-live > span.off { display: block; }
+  .cycle.is-live > span.on { opacity: 1; transform: none; }
+  @starting-style { .cycle.is-live > span.on { opacity: 0; transform: translateY(8px); } }
+  .cycle.is-live > span.off { transform: translateY(-8px); }
+}
+
+/* Library: the real covers; they fan out of a stack as the shelf arrives */
+.shelf-covers { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 760px; }
+.shelf-covers figcaption { font-size: var(--text-1); }
+.shelf-more { margin: var(--space-6) 0 0; font-size: var(--text-1); color: var(--text-muted); }
+.shelf-more span { color: var(--text); font-weight: 600; }
+@media (max-width: 860px) { .shelf-covers { grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; scroll-snap-type: none; padding-bottom: 0; gap: var(--space-6) var(--space-4); } }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .shelf-covers li { animation: fan linear both; animation-timeline: view(); animation-range: entry 5% cover 35%; }
+  }
+}
+@keyframes fan { from { transform: translateX(calc(var(--i) * -100% - var(--i) * var(--space-6))) rotate(calc(var(--i) * -3deg)); } }
+@media (max-width: 860px) { @keyframes fan { from { transform: translateY(24px); } } }
+
+/* A photo in the margin column, held in place while the list scrolls */
+.margin-photo { margin: var(--space-6) var(--space-3) 0 0; }
+.margin-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.margin-photo.tall img { aspect-ratio: 3 / 4; }
+@media (min-width: 861px) { .hymn > .margin:has(.margin-photo) { position: sticky; top: calc(var(--header-h) + var(--space-8)); align-self: start; } }
+@media (max-width: 860px) { .margin-photo { margin-bottom: var(--space-8); } .margin-photo img { aspect-ratio: 16 / 10; } }
+
+/* Photo with the language board laid over it */
+.photo-with-card { position: relative; margin: 0 var(--space-3) 0 0; }
+.photo-with-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-with-card .lang-board { position: relative; z-index: 1; width: min(92%, 460px); margin: calc(-1 * var(--space-24)) 0 0 calc(-1 * var(--space-8)); padding: var(--space-4) var(--space-6); }
+.photo-with-card .lang-board dd { font-size: var(--text-3); }
+@media (max-width: 860px) { .photo-with-card .lang-board { margin: calc(-1 * var(--space-12)) 0 0 var(--space-4); width: calc(100% - var(--space-4)); } }
+
+/* Three short pillars in place of explained points */
+.pillars { list-style: none; margin: 0 0 var(--space-8); padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); border-top: 1px solid var(--border); padding-top: var(--space-4); }
+.pillars li { display: flex; align-items: center; gap: var(--space-2); font-weight: 600; }
+.pillars li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--highlight); flex: none; }
+.on-blue .pillars, .on-deep .pillars { border-color: rgb(255 255 255 / .22); }
+
+/* Stats beside the congregation photo */
+.stats-split .h2 { margin-bottom: var(--space-8); max-width: 15ch; }
+.stats-split .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: var(--space-8); }
+.stats-split .stats dt { font-size: var(--text-6); }
+
+/* Photos open from the gilt edge and drift a little inside their frame */
+.frame { overflow: clip; border-radius: var(--radius-sm); }
+.split-photo .frame img, .margin-photo .frame img, .photo-with-card .frame img { display: block; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .frame.reveal { animation: open-from-edge linear both; animation-timeline: view(); animation-range: entry 0% cover 30%; }
+    .frame.reveal img { animation: drift linear both; animation-timeline: view(); animation-range: cover 0% cover 100%; }
+  }
+}
+@keyframes open-from-edge { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes drift { from { transform: scale(1.08) translateY(-3%); } to { transform: scale(1.08) translateY(3%); } }
+
+/* The week: each dot lights gold as the line reaches it */
+.week > li { view-timeline-name: --step; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .week > li::before { animation: dot-light linear both; animation-timeline: --step; animation-range: entry 70% cover 45%; }
+  }
+}
+@keyframes dot-light { from { background: var(--ground); box-shadow: 0 0 0 4px var(--ground), inset 0 0 0 2px var(--border); } }
+
+/* Header deepens as the page scrolls */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .site-header:not(.paper) { animation: header-deepen linear both; animation-timeline: scroll(root); animation-range: 0 240px; }
+    .site-header .brand img { animation: brand-settle linear both; animation-timeline: scroll(root); animation-range: 0 240px; }
+  }
+}
+@keyframes header-deepen { to { background-color: var(--field-deep); } }
+@keyframes brand-settle { to { transform: scale(.88); } }

@@ -191,3 +191,21 @@ owner before launch, or replace with GOFAMINT's own class photos.
   where it is in the first screen; on phones it sits below the shortcuts.
 - 31 Dec 2026: the owner approved all four photos (two CC0 church photos,
   the convention and leaders photos) for use on the site; keep them.
+- 1 Jan 2027 (round 2): the owner found the site too wordy. Main-column
+  text is about half (home 950 to 547 words, app 632 to 432, about 253 to
+  143); menu descriptions are gone; each feature keeps one line. The hero
+  task shortcuts are dropped because the header and the doors already list
+  those tasks.
+- 1 Jan 2027 (round 2): six more CC0 photos from the same Northern Nigeria
+  conference set (four by Galadima002, one by MOIBARDE), served up to 2000px
+  wide. The convention and leaders photos leave the site: they were
+  low-resolution broadcast frames.
+- 1 Jan 2027 (round 2): motion, all CSS scroll timelines inside
+  reduced-motion and @supports guards, except one script: the hero lesson
+  title changes language every 2.6s, because switching language is the
+  app's own job. It runs only in view, has a pause button (WCAG 2.2.2),
+  and only the visible translation is rendered. The rest: covers fan out
+  of a stack, photos open from the gilt edge and drift, week dots light up
+  in turn, the header deepens and the logo settles as the page scrolls.
+- 1 Jan 2027 (round 2): on phones the four library covers are a 2x2 grid,
+  not a side-scroller, so none are hidden off screen.
